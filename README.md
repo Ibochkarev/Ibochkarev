@@ -7,13 +7,10 @@
 
 # Ivan Bochkarev
 
-**Frontend · Vue 3 / Nuxt · MODX**
+**Vue / Nuxt · MODX 3 · Open source**
 
-Веб-приложения, extras и документация.
-Контрибьютор Vue, Nuxt и экосистемы MODX.
+Vue/Nuxt-интерфейсы + экосистема MODX 3: от extras до ядра и документации.
 
-[ibochkarev.ru](https://ibochkarev.ru)
-·
 [Telegram](https://t.me/ibochkarev)
 ·
 [Email](mailto:ivanx86@gmail.com)
@@ -29,7 +26,13 @@
 - Правки ядра и экосистемы **MODX**: безопасность, тесты, CI, релизы.
 - Русские переводы документации **Vue** и **Nuxt**.
 
-Живу в Омске. По проектам можно писать в Telegram или на почту.
+## Чем могу помочь
+
+- Собрать интерфейс на Vue 3/Nuxt и подключить его к MODX 3 через headless API.
+- Развить магазин на MiniShop3: extras, оплата, доставка, админка.
+- Привести MODX-проект в порядок: безопасность, тесты, CI, апгрейд до 3.x.
+
+Омск (UTC+6). По проектам — в Telegram или на почту.
 
 ## Open source
 
@@ -46,35 +49,29 @@
 | [nuxt/nuxt](https://github.com/nuxt/nuxt) | Документация, API, DX · [мои PR](https://github.com/nuxt/nuxt/pulls?q=is%3Apr+author%3AIbochkarev) |
 | [translation-gang/nuxt](https://github.com/translation-gang/nuxt) | Русский перевод документации Nuxt · [мои PR](https://github.com/translation-gang/nuxt/pulls?q=is%3Apr+author%3AIbochkarev) |
 | [vuejs-translations/docs-ru](https://github.com/vuejs-translations/docs-ru) | Перевод документации Vue 3 · [мои PR](https://github.com/vuejs-translations/docs-ru/pulls?q=is%3Apr+author%3AIbochkarev) |
-| [translation-gang/nuxt.com](https://github.com/translation-gang/nuxt.com) | Русская версия сайта Nuxt · [сайт](https://nuxt-ru.vercel.app) · [мои PR](https://github.com/translation-gang/nuxt.com/pulls?q=is%3Apr+author%3AIbochkarev) |
+| [translation-gang/nuxt.com](https://github.com/translation-gang/nuxt.com) | Русская версия сайта Nuxt · [мои PR](https://github.com/translation-gang/nuxt.com/pulls?q=is%3Apr+author%3AIbochkarev) |
+
+Документация на русском: [Vue](https://ru.vuejs.org) · [Nuxt](https://github.com/translation-gang/nuxt.com) · [MODX](https://docs.modx.pro).
 
 ### MODX
 
 Участник [modx-pro](https://github.com/modx-pro). Пишу extras, правки ядра и документацию.
 
-[modxcms/revolution](https://github.com/modxcms/revolution)
-·
-[MiniShop3](https://github.com/modx-pro/MiniShop3)
-·
-[Docs](https://github.com/modx-pro/Docs)
-·
-[Sendex](https://github.com/modx-pro/Sendex)
-·
-[Localizator3](https://github.com/modx-pro/Localizator3)
-·
-[Community](https://github.com/modx-pro/Community)
-·
-[Tickets](https://github.com/modx-pro/Tickets)
-·
-[vueTools](https://github.com/modx-pro/vueTools)
-
-Также правлю [controlErrorLog](https://github.com/sergant210/controlErrorLog), [AdminTools](https://github.com/sergant210/AdminTools) и [FormIt](https://github.com/Sterc/FormIt).
+| Направление | Репозитории |
+| --- | --- |
+| Ядро MODX 3 | [modxcms/revolution](https://github.com/modxcms/revolution) |
+| Документация | [modx-pro/Docs](https://github.com/modx-pro/Docs) · [docs.modx.pro](https://docs.modx.pro) |
+| Магазин | [MiniShop3](https://github.com/modx-pro/MiniShop3) · [Sendex](https://github.com/modx-pro/Sendex) · [Localizator3](https://github.com/modx-pro/Localizator3) |
+| Vue для MODX | [vueTools](https://github.com/modx-pro/vueTools) · [Community](https://github.com/modx-pro/Community) |
+| Экосистема | [Tickets](https://github.com/modx-pro/Tickets) · [controlErrorLog](https://github.com/sergant210/controlErrorLog) · [AdminTools](https://github.com/sergant210/AdminTools) · [FormIt](https://github.com/Sterc/FormIt) |
 
 [PR в modx-pro](https://github.com/search?q=author%3AIbochkarev+type%3Apr+is%3Amerged+org%3Amodx-pro&type=pullrequests)
 ·
 [PR в modxcms](https://github.com/search?q=author%3AIbochkarev+type%3Apr+is%3Amerged+org%3Amodxcms&type=pullrequests)
 
 ## Проекты
+
+Начните с [ImageOptimizer](https://github.com/Ibochkarev/ImageOptimizer) (WebP/AVIF без правки чанков) и [mxHeadless](https://github.com/Ibochkarev/mxHeadless) (REST API для MODX 3).
 
 <div align="center">
   <a href="https://github.com/Ibochkarev/ImageOptimizer">
