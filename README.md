@@ -25,7 +25,8 @@
 ## Чем занимаюсь
 
 - Интерфейсы на **Vue 3** и **Nuxt**: Pinia, PrimeVue, Vite, TypeScript.
-- Extras и документация для **MODX 3**: магазин, редакторы, картинки, антиспам.
+- Extras и документация для **MODX 3**: магазин, редакторы, картинки, headless API, антиспам.
+- Правки ядра и экосистемы **MODX**: безопасность, тесты, CI, релизы.
 - Русские переводы документации **Vue** и **Nuxt**.
 
 Живу в Омске. По проектам можно писать в Telegram или на почту.
@@ -57,9 +58,17 @@
 ·
 [Docs](https://github.com/modx-pro/Docs)
 ·
+[Sendex](https://github.com/modx-pro/Sendex)
+·
+[Localizator3](https://github.com/modx-pro/Localizator3)
+·
+[Community](https://github.com/modx-pro/Community)
+·
 [Tickets](https://github.com/modx-pro/Tickets)
 ·
 [vueTools](https://github.com/modx-pro/vueTools)
+
+Также правлю [controlErrorLog](https://github.com/sergant210/controlErrorLog), [AdminTools](https://github.com/sergant210/AdminTools) и [FormIt](https://github.com/Sterc/FormIt).
 
 [PR в modx-pro](https://github.com/search?q=author%3AIbochkarev+type%3Apr+is%3Amerged+org%3Amodx-pro&type=pullrequests)
 ·
@@ -74,6 +83,9 @@
   <a href="https://github.com/Ibochkarev/mxEditorJs">
     <img src="./assets/cards/pin-mxeditorjs-dark.svg" alt="mxEditorJs: блочный редактор Editor.js для MODX 3" />
   </a>
+  <a href="https://github.com/Ibochkarev/mxHeadless">
+    <img src="./assets/cards/pin-mxheadless-dark.svg" alt="mxHeadless: REST API gateway для MODX 3" />
+  </a>
   <a href="https://github.com/modx-pro/vueTools">
     <img src="./assets/cards/pin-vuetools-dark.svg" alt="vueTools: Vue 3, Pinia и PrimeVue для MODX extras" />
   </a>
@@ -82,7 +94,7 @@
   </a>
 </div>
 
-Ещё extras: [CrawlerDetect](https://github.com/Ibochkarev/CrawlerDetect) (боты и формы без CAPTCHA), [Reactions](https://github.com/Ibochkarev/Reactions) (реакции для MODX 3).
+Ещё extras: [CrawlerDetect](https://github.com/Ibochkarev/CrawlerDetect) (боты и формы без CAPTCHA), [Reactions](https://github.com/Ibochkarev/Reactions) (реакции для MODX 3), [Modx3ProfilerToolbar](https://github.com/Ibochkarev/Modx3ProfilerToolbar) (профилировщик MODX 3), [YandexMapsLocator](https://github.com/Ibochkarev/YandexMapsLocator) (локатор на картах Яндекса). Для проверки PR MODX 3 — [modx-pr-tester](https://github.com/Ibochkarev/modx-pr-tester) (локальный Docker-стенд).
 
 ## Стек
 
@@ -91,6 +103,7 @@
 | Frontend | Vue 3, Nuxt, TypeScript, Pinia, PrimeVue, Vite, VitePress |
 | Backend | PHP, MODX, MySQL, Composer |
 | UI | Tailwind, Sass, Figma |
+| CI/CD | GitHub Actions, Docker |
 
 ## Активность
 

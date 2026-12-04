@@ -4,7 +4,7 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 OUT="$ROOT/assets/cards"
-BASE="${STATS_API:-https://github-readme-stats.shion.dev}"
+BASE="${STATS_API:-https://github-readme-stats-fast.vercel.app}"
 STREAK_API="${STREAK_API:-https://streak-stats.demolab.com}"
 
 mkdir -p "$OUT"
@@ -31,6 +31,7 @@ STATS_QS="username=${USER}&show_icons=true&include_all_commits=true&show=prs_mer
 fetch "${BASE}/api?${STATS_QS}" "$OUT/stats-dark.svg"
 fetch "${BASE}/api/pin/?username=${USER}&repo=ImageOptimizer&theme=vue-dark&hide_border=true" "$OUT/pin-imageoptimizer-dark.svg"
 fetch "${BASE}/api/pin/?username=${USER}&repo=mxEditorJs&theme=vue-dark&hide_border=true" "$OUT/pin-mxeditorjs-dark.svg"
+fetch "${BASE}/api/pin/?username=${USER}&repo=mxHeadless&theme=vue-dark&hide_border=true" "$OUT/pin-mxheadless-dark.svg"
 fetch "${BASE}/api/pin/?username=modx-pro&repo=vueTools&theme=vue-dark&hide_border=true" "$OUT/pin-vuetools-dark.svg"
 fetch "${BASE}/api/pin/?username=modx-pro&repo=MiniShop3&theme=vue-dark&hide_border=true" "$OUT/pin-minishop3-dark.svg"
 fetch "${STREAK_API}/?user=${USER}&theme=vue-dark&hide_border=true" "$OUT/streak-dark.svg"
