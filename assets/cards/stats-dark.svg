@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">&#1057;&#1090;&#1072;&#1090;&#1080;&#1089;&#1090;&#1080;&#1082;&#1072; GitHub &#1087;&#1086;&#1083;&#1100;&#1079;&#1086;&#1074;&#1072;&#1090;&#1077;&#1083;&#1103; Bochkarev Ivan, Rank: A-</title>
-        <desc id="descId">Всего звёзд: 14, Всего коммитов  : 6033, Всего запросов изменений: 1726, Всего объединённых запросов: 1223, Всего запросов проверено: 154, Всего вопросов: 681, Внесено вклада (за прошлый год): 39</desc>
+        <desc id="descId">Всего звёзд: 14, Всего коммитов  : 6104, Всего запросов изменений: 1769, Всего объединённых запросов: 1258, Всего запросов проверено: 162, Всего вопросов: 726, Внесено вклада (за прошлый год): 39</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 69.12489979355249;
+        stroke-dashoffset: 69.09418008690807;
       }
     }
   
@@ -166,7 +166,7 @@
         x="269.01"
         y="12.5"
         data-testid="commits"
-      >6k</text>
+      >6.1k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -181,7 +181,7 @@
         x="269.01"
         y="12.5"
         data-testid="prs"
-      >1.7k</text>
+      >1.8k</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -196,7 +196,7 @@
         x="269.01"
         y="12.5"
         data-testid="prs_merged"
-      >1.2k</text>
+      >1.3k</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -211,7 +211,7 @@
         x="269.01"
         y="12.5"
         data-testid="reviews"
-      >154</text>
+      >162</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -226,7 +226,7 @@
         x="269.01"
         y="12.5"
         data-testid="issues"
-      >681</text>
+      >726</text>
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
