@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">&#1057;&#1090;&#1072;&#1090;&#1080;&#1089;&#1090;&#1080;&#1082;&#1072; GitHub &#1087;&#1086;&#1083;&#1100;&#1079;&#1086;&#1074;&#1072;&#1090;&#1077;&#1083;&#1103; Bochkarev Ivan, Rank: A-</title>
-        <desc id="descId">Всего звёзд: 14, Всего коммитов  : 6966, Всего запросов изменений: 2117, Всего объединённых запросов: 1582, Всего запросов проверено: 172, Всего вопросов: 1069, Внесено вклада (за прошлый год): 44</desc>
+        <desc id="descId">Всего звёзд: 14, Всего коммитов  : 7103, Всего запросов изменений: 2157, Всего объединённых запросов: 1622, Всего запросов проверено: 172, Всего вопросов: 1103, Внесено вклада (за прошлый год): 44</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 68.82025528532644;
+        stroke-dashoffset: 68.78990223792276;
       }
     }
   
@@ -166,7 +166,7 @@
         x="269.01"
         y="12.5"
         data-testid="commits"
-      >7k</text>
+      >7.1k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -181,7 +181,7 @@
         x="269.01"
         y="12.5"
         data-testid="prs"
-      >2.1k</text>
+      >2.2k</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
